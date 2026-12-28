@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4eb">
+  <meta name="description" content="Ghanaian favorites, freshly prepared and served with a little warmth.">
+  <title>Adu — Ghanaian food, made with heart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" data-page="home" aria-label="Adu home">
+      <span class="brand-mark" aria-hidden="true">O</span>
+      <span class="brand-name">Adu</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-link" type="button" data-page="home" aria-current="page">Home</button>
+      <button class="nav-link" type="button" data-page="menu">Menu</button>
+      <button class="nav-link" type="button" data-page="about">About</button>
+      <button class="nav-link cart-link" type="button" data-page="cart">
+        Cart <span class="cart-count" id="cart-count" aria-label="0 items in cart">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page is-active" id="home" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Ghanaian comfort · Made with heart</p>
+          <h1 id="home-title">A little taste<br>of <em>the Med.</em></h1>
+          <p>From smoky jollof to hearty soups and stews, we serve Ghanaian favorites with generous portions and a warm welcome.</p>
+          <button class="button" type="button" data-page="menu">Explore the menu <span aria-hidden="true">→</span></button>
+        </div>
+        <span class="hero-note">Good food. Better company.</span>
+      </div>
+      <div class="welcome">
+        <div>
+          <p class="eyebrow">Gather around</p>
+          <h2>Made for lingering.</h2>
+          <p>We bring beloved Ghanaian dishes to the table with fresh ingredients, bold flavors, and room for everyone to share.</p>
+          <button class="button" type="button" data-page="about">Our story <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="welcome-art" role="img" aria-label="A colorful Ghanaian food platter"></div>
+      </div>
+    </section>
+
+    <section class="page" id="menu" aria-labelledby="menu-title">
+      <div class="page-shell">
+        <div class="page-heading">
+          <p class="eyebrow">Ghanaian favorites, freshly prepared</p>
+          <h1 id="menu-title">Menu</h1>
+          <p>Comforting classics from across Ghana, Made right for your taste buds.</p>
+        </div>
+        <div class="menu-grid" id="menu-grid"></div>
+      </div>
+    </section>
+
+    <section class="page" id="about" aria-labelledby="about-title">
+      <div class="about-layout">
+        <div class="about-photo" role="img" aria-label="The warm, welcoming interior of Adu"></div>
+        <div class="about-copy">
+          <p class="eyebrow">A table with a story</p>
+          <h2 id="about-title">Rooted in good food. Made for good company.</h2>
+          <p>At Adu, Ghanaian cooking is rooted in family recipes passed down through generations. We bring together time-honoured techniques, fresh ingredients, and the bold flavours that make every meal memorable.</p>
+          <p>Our menu celebrates Ghana's rich culinary traditions, from smoky party jollof and waakye to kenkey, grilled tilapia, and comforting local soups. Every dish is cooked with care and served generously.</p>
+          <p>Come to celebrate a special occasion, share a meal with friends, or simply enjoy a taste of home. At Adu, everyone is welcome to pull up a chair.</p>
+          <p class="about-signoff">Pull up a chair, — The Adu family</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="cart" aria-labelledby="cart-title">
+      <div class="page-shell cart-page">
+        <div class="page-heading">
+          <p class="eyebrow">A little something delicious</p>
+          <h1 id="cart-title">Your cart</h1>
+          <p>Good choices. We can't wait for you to try them.</p>
+        </div>
+        <div id="cart-content" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Adu</span>
+    <span>Ga Odumase, Accra</span>
+    <span>Made slowly, shared generously.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
